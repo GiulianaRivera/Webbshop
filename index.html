@@ -1,97 +1,158 @@
-<html>
-    <!DOCTYPE html>
-    <html lang="sv">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Webbdesign</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
+<!DOCTYPE html>
+<!-- 
+**************************
+Namn: Giuliana Rivera
+Skola: Ehrensvärska Gymnasiet 
+Klass: TE3A
+e-mail: giulianabelen.riverarecinos.e@skola.karlskrona.se
+Version: 1.0
+Dokument namn: index.html
+Senaste updateringen: 2026-05-25s
+**************************
+-->
 
-    <body>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basket tips </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-    <!-- <header class="header">
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo-container">
+      <a href="https://www.nba.com/"><img src="Bilder/NBAlogo3.png" alt="NBA" class="logo-img"></a>
+      <a href="https://www.wnba.com/"><img src="Bilder/WNBAlogo.png" alt="WNBA" class="logo-img"></a>
+      <a href = "index.html" ><span class="logo-text">Basketshoppen</span></a>
+    </div>
 
-        <h1>Lumino art UF</h1>
+    <nav class="nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li class="dropdown">
+          <button class="dropbtn">Produkter ▾</button>
+          <ul class="dropdown-menu">
+            <li><a href="skor.html">Skor</a></li>
+            <li><a href="bollar.html">Bollar</a></li>
+            <li><a href="kläder.html">Jerseys</a></li>
+          </ul>
+        </li>
+        <li><a href="omoss.html">Om oss</a></li>
+      </ul>
+    </nav>
 
-        <nav class="menu" aria-label="Huvudnavigation">
-            <ul>
-                <li><a href="#">Produkter</a></li>
-                <li><a href="#">Om oss</a></li>
-                <li><a href="#">Kontakt</a></li>
-            </ul>
-        </nav>
+     <button class="hamburger" aria-label="Öppna meny">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
 
-        <aside class="icons">
-            <button class="icon" aria-label="Profil">👤</button>
-            <button class="icon" aria-label="Favoriter">❤</button>
-            <button class="icon" aria-label="Varukorg">👜</button>
-        </aside>
+  <main>
 
-    </header> -->
+    <!-- =BILD KARRUSELL -->
+    <section class="hero" aria-label="Bildspel">
+      <div class="hero-track" id="heroTrack">
 
-        <header class="header">
-            <h1 class="logo">Lumino art UF</h1>
+        <div class="hero-slide">
+          <img src="Bilder/skor/kobeMambacita.jpg" alt="kobe Mambacita shoes">
+          <div class="hero-text">
+            <h1>Basket Skor</h1>
+            <p>Prestanda och stil på planen</p>
+            <a href="skor.html" class="hero-btn">Shoppa skor</a>
+          </div>
+        </div>
 
-            <div class="nav-right">  <!-- ← ny wrapper -->
-                <nav class="menu">
-                    <ul>
-                        <li><a href="#">Produkter</a></li>
-                        <li><a href="#">Om oss</a></li>
-                        <li><a href="#">Kontakt</a></li>
-                    </ul>
-                </nav>
+        <div class="hero-slide">
+          <img src="Bilder/bollar/wilson3x3.jpg" alt="Basketboll Wilson 3x3">
+          <div class="hero-text">
+            <h1>Basketbollar</h1>
+            <p>För träning och match</p>
+            <a href="bollar.html" class="hero-btn">Shoppa bollar</a>
+          </div>
+        </div>
 
-                <li class="dropdown">
-                    <a href="#" class="dropdown-toggle">Om oss</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#">Vår historia</a></li>
-                        <li><a href="#">Vårt team</a></li>
-                        <li><a href="#">Vision</a></li>
-                    </ul>
-                </li>
+        <div class="hero-slide">
+          <img src="Bilder/Kläser/frontBannerjerseys.png" alt="Caitlin Clark Jersey">
+          <div class="hero-text">
+            <h1>Jerseys</h1>
+            <p>Spela som ett proffs</p>
+            <a href="kläder.html" class="hero-btn">Shoppa jerseys</a>
+          </div>
+        </div>
 
-                <div class="icons">
-                    <!-- dina ikoner här -->
-                </div>
-            </div>
-        </header>
+      </div>
 
-        <main class="wrapper">
+      <button class="hero-prev" aria-label="Föregående">&#10094;</button>
+      <button class="hero-next" aria-label="Nästa">&#10095;</button>
 
-        <section class="hero">
-
-            <figure>
-                <img src="https://via.placeholder.com/1200x450" alt="Stor huvudbild">
-            </figure>
-
-        </section>
-
-
-        <section class="gallery">
-
-            <article class="card">
-                <figure>
-                    <img src="https://via.placeholder.com/600x400" alt="Produktbild">
-                </figure>
-            </article>
-
-            <article class="card">
-                <figure>
-                    <img src="https://via.placeholder.com/600x400" alt="Produktbild">
-                </figure>
-            </article>
-
-        </section>
-
-        </main>
+      <div class="hero-dots">
+        <button class="dot active" aria-label="Slide 1"></button>
+        <button class="dot" aria-label="Slide 2"></button>
+        <button class="dot" aria-label="Slide 3"></button>
+      </div>
+    </section>
 
 
-        <footer>
-        <p>© 2026 Lumino art UF</p>
-        </footer>
+    <!--  BRA PRODUKETER -->
+    <section class="products" aria-labelledby="products-title">
+      <h2 id="products-title">Populära produkter</h2>
 
-        <script src="script.js"></script>
-    </body>
+      <div class="product-grid">
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="Bilder/bollar/wilsonevonxt.jpg" alt="Basketboll wilson evo nxt ">
+          </div>
+          <div class="product-info">
+            <h3>Wilson Evo nxt</h3>
+            <a href="bollar.html" class="btn">Se produkt</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="Bilder/Kläser/dubsBlue.jpg" alt="Golden State Warriors Icon Edition jersey">
+          </div>
+          <div class="product-info">
+            <h3>Golden State Warriors Icon Edition jersey</h3>
+            <a href="skor.html" class="btn">Se produkt</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="Bilder/skor/kobebrucelee.jpg" alt="Nike Kobe 5 Protro Bruce Lee basketskor ">
+          </div>
+          <div class="product-info">
+            <h3>Nike Kobe 5 Protro Bruce Lee basketskor</h3>
+            <a href="kläder.html" class="btn">Se produkt</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="Bilder/Kläser/uconn.jpg" alt="UConn womens' basketjersey">
+          </div>
+          <div class="product-info">
+            <h3>UConn jersey</h3>
+            <a href="bollar.html" class="btn">Se produkt</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Basketshoppen</p>
+  </footer>
+
+   <script src="script.js"></script>
+ 
+
+</body>
 </html>
-

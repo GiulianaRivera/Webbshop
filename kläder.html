@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<!-- 
+**************************
+Namn: Giuliana Rivera
+Skola: Ehrensvärska Gymnasiet 
+Klass: TE3A
+e-mail: giulianabelen.riverarecinos.e@skola.karlskrona.se
+Version: 1.0
+Dokument namn: Kläder.html
+Senaste updateringen: 2026-05-25
+**************************
+-->
+
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jerseys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="logo-container">
+      <a href="https://www.nba.com/"><img src="Bilder/NBAlogo3.png" alt="NBA" class="logo-img"></a>
+      <a href="https://www.wnba.com/"><img src="Bilder/WNBAlogo.png" alt="WNBA" class="logo-img"></a>
+      <a href = "index.html" ><span class="logo-text">Basketshoppen</span></a>
+    </div>
+
+    <nav class="nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li class="dropdown">
+          <button class="dropbtn">Produkter ▾</button>
+          <ul class="dropdown-menu">
+            <li><a href="skor.html">Skor</a></li>
+            <li><a href="bollar.html">Bollar</a></li>
+            <li><a href="kläder.html">Jerseys</a></li>
+          </ul>
+        </li>
+        <li><a href="omoss.html">Om oss</a></li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" aria-label="Öppna meny">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+
+  <main>
+
+    <!-- ===== PAGE HERO ===== -->
+    <!-- Byt src mot din banner-bild -->
+    <div class="page-hero">
+      <img src="Bilder/skor-banner.jpg" alt="Basket skor">
+      <div class="page-hero-text">
+        <h1>Jerseys</h1>
+        <p>Några av de bästa och snyggaste jerseys som finns just nu</p>
+      </div>
+    </div>
+
+
+    <!-- ===== PRODUKTER ===== -->
+    <section class="products" aria-labelledby="skor-title">
+      <h2 id="skor-title">Alla Jerseys</h2>
+
+      <div class="product-grid">
+
+        <!--
+          Hover-bild: lägg till data-hover="Bilder/sko1-hover.jpg"
+          för att visa en annan bild när musen är över kortet.
+          Primär bild: src="Bilder/sko1.jpg"
+        -->
+
+        <!-- JERSEY 1 -->
+        <article class="product-card">
+          <!-- <div class="product-badge">Nyhet</div> -->
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/76ers.jpg"
+              data-hover="Bilder/Kläser/76ers2.jpg"
+              alt="Philadelphia 76ers 2025/26 Hardwood Classics"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Philadelphia 76ers</span>
+            <h3>Philadelphia 76ers 2025/26 Hardwood Classics</h3>
+            <div class="product-meta">
+              <!-- <p class="price">1 599 kr</p> -->
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://www.basketshop.se/product/nba-swingman-jersey-philadelpha-76ers-allen-iverson-svart?sku=SMJYGS18201-XS" class="btn">Hitta Produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 2 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/acesblack.jpg"
+              data-hover="Bilder/Kläser/acesblack2.jpg"
+              alt="Las Vegas Aces Nike Black 2021 Rebel Edition Victory Player Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Las Vegas Aces</span>
+            <h3>Las Vegas Aces Nike Black 2021 Rebel Edition Victory Player Jersey</h3>
+            <div class="product-meta">
+              <!-- <p class="price">1 899 kr</p> -->
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://www.nbastore.eu/en/las-vegas-aces/las-vegas-aces-nike-wnba-rebel-jersey-aja-wilson/t-21128405+p-67804448809830+z-9-2284913304" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 3 -->
+        <article class="product-card">
+          <!-- <div class="product-badge sale">Rea</div> -->
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/breeze.jpg"
+              data-hover="Bilder/Kläser/breeze2.jpg"
+              alt="Breeze Basketball Club Under Armour Club Edition Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Breeze BC Unrivaled</span>
+            <h3>Breeze Basketball Club Under Armour Club Edition Jersey</h3>
+            <div class="product-meta">
+              <!-- <p class="price"><span class="old-price">1 499 kr</span> 999 kr</p> -->
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://shop.unrivaled.basketball/products/breeze-basketball-club-under-armour-club-edition-jersey?variant=47871991087329" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 4 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/cc22indiana.jpg"
+              data-hover="Bilder/Kläser/cc22indiana2.jpg"
+              alt="Indiana Fever Nike Navy 2024 WNBA Explorer Edition Victory Player Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Indiana Fever</span>
+            <h3>Indiana Fever Nike Navy 2024 WNBA Explorer Edition Victory Player Jersey</h3>
+            <div class="product-meta">
+              <!-- <p class="price">2 199 kr</p> -->
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://wnbastore.nba.com/indiana-fever/unisex-indiana-fever-caitlin-clark-nike-navy-2024-wnba-draft-explorer-edition-victory-player-jersey/t-92211229+p-91993471006394+z-8-1204330305?_ref=p-DLP:m-GRID:i-r0c0:po-0" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 5 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/cc22indyred.jpg"
+              data-hover="Bilder/Kläser/cc22indyred2.jpg"
+              alt="Indiana Fever Nike Red 2024 WNBA Draft Rebel Edition Victory Player Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Indiana fever</span>
+            <h3>Indiana Fever Nike Red 2024 WNBA Draft Rebel Edition Victory Player Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://wnbastore.nba.com/indiana-fever/unisex-indiana-fever-caitlin-clark-nike-red-2024-wnba-draft-rebel-edition-victory-player-jersey/t-25981218+p-24551261143913+z-8-3166597660?_ref=p-DLP:m-GRID:i-r1c1:po-4" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 6 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/cc22iowa.jpg"
+              data-hover="Bilder/Kläser/cc22iowa2.jpg"
+              alt="Caitlin Clark Iowa University jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">University of Iowa</span>
+            <h3>Caitlin Clark Iowa University jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.nike.com/t/caitlin-clark-iowa-big-kidsreplica-jersey-qMeFiqBr/P42009CCWB-BLK" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 7 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/celticsgreen.jpg"
+              data-hover="Bilder/Kläser/celticsgreen2.jpg"
+              alt="Kelly Green Boston Celtics Swingman Jersey - Icon Edition"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Boston Celtics</span>
+            <h3>Kelly Green Boston Celtics Swingman Jersey - Icon Edition</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://www.celticsstore.com/unisex-nike-jayson-tatum-kelly-green-boston-celtics-swingman-jersey-icon-edition/p-26624911812190+z-9910-40362449?_ref=p-DLP:m-GRID:i-r0c2:po-2" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 8 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/celticsStatement.jpg"
+              data-hover="Bilder/Kläser/celticsStatement2.jpg"
+              alt="Boston Celtics 2024-25 City Edition"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Boston Celtics</span>
+            <h3>Boston Celtics 2024-25 City Edition</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://www.basket4ballers.com/en/51554-maillot-nba-jayson-tatum-boston-celtics-nike-city-edition-swingman-fq4335-011.html?srsltid=AfmBOopAh_FSB0dI1fResyInrrn6-0yRxevZcFddD6bJg-hxpag_B-UuvF8#/68-tailles-s" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 9 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/charlottecityedition.jpg"
+              data-hover="Bilder/Kläser/charlottecityedition2.jpg"
+              alt="Charlotte Hornets 2021-22 City Edition"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Charlotte Hornets </span>
+            <h3>Charlotte Hornets 2021-22 City Edition</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.joom.com/sv/products/68c871bc504e1e0188c82879?currency=SEK&utm_productid=68c871bc504e1e0188c82879&utm_freeze_token=eyJraWQiOiJ2MSIsInR5cCI6IkpXVCIsImFsZyI6IkVTMjU2In0.eyJleHAiOjE3NzgwMzU4MzQsInIiOiJTRSIsImMiOiJTRUsiLCJ2Ijp0cnVlLCJwcyI6W3sicCI6IjY4Yzg3MWJjNTA0ZTFlMDE4OGM4Mjg3OSIsInYiOiI2OGM4NzFiYzUwNGUxZWNiODhjODI4N2UiLCJjIjoxMjgwLjB9XX0.P84e-tGxX_UMooe-IA8uplXqZJBz3lSis71STm8tcueqKFe61WgpKKXbz_HnFNqoVTdxB-ztPCxYv6aHO4sDxQ&variant_id=68c871bc504e1ecb88c8287e&gsAttrs=eyJyZWdpb24iOiJTRSJ9&u=1&utm_audienceid=advertising_web_gg_2d&srsltid=AfmBOoqdWG3WDh492p7ROojQU5k7HTUmoZPLI3zMQ6U9ahNQqGEoN7HKNxY" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 10 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/chitownblack.jpg"
+              data-hover="Bilder/Kläser/chitownblack2.jpg"
+              alt="Unisex Chicago Sky Nike Black 2025 WNBA Explorer Edition Victory Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Chicago Sky</span>
+            <h3>Unisex Chicago Sky Nike Black 2025 WNBA Explorer Edition Victory Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://wnbastore.nba.com/chicago-sky/unisex-chicago-sky-hailey-van-lith-nike-black-2025-wnba-draft-explorer-edition-victory-jersey/t-14760159+p-027792674415336+z-9-83491693?_ref=p-DLP:m-GRID:i-r1c0:po-3" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 11 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/clevelandShirt.jpg"
+              data-hover="Bilder/Kläser/clevelandShirt2.jpg"
+              alt="Cleveland Cavaliers Pride Jersey 2015-2017"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Cleveland Cavaliers</span>
+            <h3>Cleveland Cavaliers Pride Jersey 2015-2017</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★☆☆</div>
+            </div>
+            <a href="https://www.ebay.com/itm/157836643528" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 12 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/dubsBlue.jpg"
+              data-hover="Bilder/Kläser/dubsBlue2.jpg"
+              alt="Nike Royal Golden State Warriors Swingman Badge Player Jersey - Icon Edition"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Golden State Warriors</span>
+            <h3>Nike Royal Golden State Warriors Swingman Badge Player Jersey - Icon Edition</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://shop.warriors.com/unisex-nike-stephen-curry-royal-golden-state-warriors-swingman-badge-player-jersey-icon-edition/p-16899331252041+z-9953-3382919864?_ref=p-DLP:m-GRID:i-r1c0:po-3" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 13 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/dubsEmpowement.jpg"
+              data-hover="Bilder/Kläser/dubsEmpowement2.jpg"
+              alt="Unisex Nike Black Golden State Warriors Swingman Badge Player Jersey - City Edition"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Golden State Warriors</span>
+            <h3>Unisex Nike Black Golden State Warriors Swingman Badge Player Jersey - City Edition</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://shop.warriors.com/unisex-nike-stephen-curry-black-golden-state-warriors-swingman-badge-player-jersey-city-edition/p-38572279516499+z-9662-4001731538?_ref=p-DLP:m-GRID:i-r1c2:po-5" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 14 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/dubsoakland.jpg"
+              data-hover="Bilder/Kläser/dubsoakland3.jpg"
+              alt="Navy Golden State Warriors 2020/21 Swingman Badge Jersey - City Edition Oakland Forever"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Golden State Warriors</span>
+            <h3>Navy Golden State Warriors 2020/21 Swingman Badge Jersey - City Edition Oakland Forever</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://shop.warriors.com/mens-nike-stephen-curry-navy-golden-state-warriors-2020/21-swingman-badge-jersey-city-edition-oakland-forever/p-26907213986299+z-9550-3937860375" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 15 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/dubsShirt.jpg"
+              data-hover="Bilder/Kläser/dubsShirt2.jpg"
+              alt="Golden State Warriors Alternate Jersey 2014-2017"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Golden State Warriors</span>
+            <h3>Golden State Warriors Alternate Jersey 2014-2017</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.ebay.com/itm/256593222267" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 16 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/dukeflagg.jpg"
+              data-hover="Bilder/Kläser/dukeflagg2.jpg"
+              alt="Mens Duke University #2 Cooper Flagg Blue High School Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Duke University</span>
+            <h3>Mens Duke University #2 Cooper Flagg Blue High School Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.dukebluedevilsstore.com/mens-duke-university-2-cooper-flagg-blue-high-school-jersey-784698-452" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 17 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/heatPinkblue.jpg"
+              data-hover="Bilder/Kläser/heatPinkblue2.jpg"
+              alt="Indiana Fever Nike Red 2024 WNBA Draft Rebel Edition Victory Player Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Miami Heat</span>
+            <h3>Nike Miami Heat 2025/26 City Edition Swingman Jersey </h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.nbastore.eu/en/miami-heat/nike-miami-heat-2025/26-city-edition-swingman-jersey-custom-unisex/t-14258571+p-808869339729050+z-9-1939502108" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 18 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/indyStrangerthings.jpg"
+              data-hover="Bilder/Kläser/indyStrangerthings2.jpg"
+              alt="STRANGER THINGS REBEL EDITION COLLECTION"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Indiana fever</span>
+            <h3>STRANGER THINGS REBEL EDITION COLLECTION</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://go.feverbasketball.com/stranger-things" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 19 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/iowapink.jpg"
+              data-hover="Bilder/Kläser/iowapink.jpg"
+              alt="Women's Iowa Hawkeyes College Basketball Pink Caitlin Clark #22 Basketball Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">University of Iowa</span>
+            <h3>Women's Iowa Hawkeyes College Basketball Pink Caitlin Clark #22 Basketball Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.iowaproshop.com/women-s-iowa-hawkeyes-college-basketball-pink-caitlin-clark-22-basketball-jersey-938508-518" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 20 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/kikiiriafen.jpg"
+              data-hover="Bilder/Kläser/kikiiriafen2.jpg"
+              alt="Kiki Rice UCLA Bruins Jordan Brand Basketball Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">UCLA</span>
+            <h3>Kiki Rice UCLA Bruins Jordan Brand Basketball Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.ebay.com/itm/358063221079" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 21 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/lacesbc.jpg"
+              data-hover="Bilder/Kläser/lacesbc2.jpg"
+              alt="Laces Basketball Club Under Armour Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Laces BC Unrivaled</span>
+            <h3>Laces Basketball Club Under Armour Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://shop.unrivaled.basketball/products/laces-basketball-club-under-armour-jersey?variant=47385013911777" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 22 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/lasparks.jpg"
+              data-hover="Bilder/Kläser/lasparks2.jpg"
+              alt="Los Angeles Sparks Nike Purple Explorer Edition Victory Player Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Los Angeles Sparks</span>
+            <h3>Los Angeles Sparks Cameron Brink Nike Purple Explorer Edition Victory Player Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="3 av 5 stjärnor">★★★☆☆</div>
+            </div>
+            <a href="https://wnbastore.nba.com/los-angeles-sparks/unisex-los-angeles-sparks-cameron-brink-nike-purple-explorer-edition-victory-player-jersey/t-36656753+p-135590619526608+z-9-360549102" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+         <!-- JERSEY 23 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/rapotorsrapotor.jpg"
+              data-hover="Bilder/Kläser/rapotorsrapotor2.jpg"
+              alt="Toronto Raptors Road 1998-99 Vince Carter Swingman Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Toronto Raptors</span>
+            <h3> Toronto Raptors Road 1998-99 Vince Carter Swingman Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://stockx.com/mitchell-ness-toronto-raptors-road-1998-99-vince-carter-swingman-jersey-purple?country=US&currencyCode=USD&size=M" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 24 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/roriharmontexas.jpg"
+              data-hover="Bilder/Kläser/roriharmontexas.jpg"
+              alt="Texas Longhorns Nike Unisex NIL Women's Basketball Jersey - Texas Orange"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">University of Texas</span>
+            <h3> Texas Longhorns Nike Unisex NIL Women's Basketball Jersey - Texas Orange</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="2 av 5 stjärnor">★★☆☆☆</div>
+            </div>
+            <a href="https://www.fanatics.com/college/texas-longhorns/texas-longhorns-nike-unisex-nil-pick-a-player-womens-basketball-jersey-texas-orange/o-27+t-35466414+p-02550087744957+z-9-446906807?aid=10352292" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 25 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/skyblue.jpg"
+              data-hover="Bilder/Kläser/skyblue2.jpg"
+              alt="Chicago Sky Candace Parker Nike Blue Rebel Edition Victory Player Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Chicago Sky</span>
+            <h3>Chicago Sky Candace Parker Nike Blue Rebel Edition Victory Player Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://wnbastore.nba.com/chicago-sky/unisex-chicago-sky-candace-parker-nike-blue-rebel-edition-victory-player-jersey/t-14218937+p-0425074407477+z-9-2972305950" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 26 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/uconn.jpg"
+              data-hover="Bilder/Kläser/uconn2.jpg"
+              alt="Paige Bueckers UConn 2023/24 College Basketball Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">UCONN</span>
+            <h3> Paige Bueckers UConn 2023/24 College Basketball Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://stockx.com/nike-paige-bueckers-uconn-2023-24-college-basketball-jersey-navy" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 27 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/usablue.jpg"
+              data-hover="Bilder/Kläser/usablue2.jpg"
+              alt="Nike Team USA Tokyo Olympics Basketball Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">USA Basketball</span>
+            <h3> Nike Team USA Tokyo Olympics Basketball Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.ebay.com/itm/358063221079" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 28 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/usakevindurant.jpg"
+              data-hover="Bilder/Kläser/usakevindurant2.jpg"
+              alt="Michael Jordan Dream Team USA 1992 Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">USA Basketball</span>
+            <h3> Michael Jordan Dream Team USA 1992 Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://www.basket4ballers.com/en/basketball-apparel/49270-maillot-nike-team-usa-1992-authentic-jersey-michael-jordan-enfant-en2b7usmj-ubtmj-y92.html?srsltid=AfmBOopsT_KriDfZ_FwIq_WP2bRrhM_pVRkQVotaYSmY8CFvz4IM5g0vJao#/411-tailles-xl_enfant_1m65_a_1m80" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 29 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/Valksbalck.jpg"
+              data-hover="Bilder/Kläser/Valksbalck2.jpg"
+              alt="Nike Kate Martin Black Golden State Valkyries Explorer Edition Victory Badge Player Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Golden State Valkyries</span>
+            <h3> Nike Kate Martin Black Golden State Valkyries Explorer Edition Victory Badge Player Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://shop.valkyries.com/en/unisex-nike-kate-martin-black-golden-state-valkyries-explorer-edition-victory-badge-player-jersey/p-685579071095821224+z-8-2104087827?_ref=p-DLP:m-GRID:i-r0c2:po-2" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 30 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/vanlithlsu.jpg"
+              data-hover="Bilder/Kläser/vanlithlsu2.jpg"
+              alt="Hailey Van Lith LSU Tigers Purple NIL Hailey Van Lith Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">LSU</span>
+            <h3> Hailey Van Lith LSU Tigers Purple NIL Hailey Van Lith Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="3 av 5 stjärnor">★★★☆☆</div>
+            </div>
+            <a href="https://www.ebay.com/itm/358063221079" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- JERSEY 31 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/Kläser/vintagesparks.jpg"
+              data-hover="Bilder/Kläser/vintagesparks2.jpg"
+              alt="Unisex Los Angeles Sparks Lisa Leslie Mitchell & Ness Gold Court Origins Swingman Jersey"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">UCLA</span>
+            <h3> Unisex Los Angeles Sparks Lisa Leslie Mitchell & Ness Gold Court Origins Swingman Jersey</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://wnbastore.nba.com/los-angeles-sparks/unisex-los-angeles-sparks-lisa-leslie-mitchell-and-ness-gold-court-origins-swingman-jersey/t-25872319+p-918825435009712+z-9-543779504" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+    
+
+
+        
+
+
+
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- S FOOTER  -->
+  <footer class="footer">
+    <p>&copy; 2026 Basketshoppen</p>
+  </footer>
+
+  <script src="script.js"></script>
+  
+
+</body>
+</html>

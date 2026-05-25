@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<!-- 
+**************************
+Namn: Giuliana Rivera
+Skola: Ehrensvärska Gymnasiet 
+Klass: TE#A
+e-mail: giulianabelen.riverarecinos.e@skola.karlskrona.se
+Version: 1.0
+Dokument namn: bollar.html
+Senaste updateringen: 2026-05-25
+**************************
+-->
+
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Bollar </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!--  HEADER  -->
+  <header class="header">
+    <div class="logo-container">
+      <a href="https://www.nba.com/"><img src="Bilder/NBAlogo3.png" alt="NBA" class="logo-img"></a>
+      <a href="https://www.wnba.com/"><img src="Bilder/WNBAlogo.png" alt="WNBA" class="logo-img"></a>
+      <a href = "index.html" ><span class="logo-text">Basketshoppen</span></a>
+    </div>
+
+    <nav class="nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li class="dropdown">
+          <button class="dropbtn">Produkter ▾</button>
+          <ul class="dropdown-menu">
+            <li><a href="skor.html">Skor</a></li>
+            <li><a href="bollar.html">Bollar</a></li>
+            <li><a href="kläder.html">Jerseys</a></li>
+          </ul>
+        </li>
+        <li><a href="omoss.html">Om oss</a></li>
+S      </ul>
+    </nav>
+
+    <button class="hamburger" aria-label="Öppna meny">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+
+  <main>
+
+    <!-- INLEDNING PÅ SIDAN -->
+    <div class="page-hero">
+      <img src="Bilder/skor-banner.jpg" alt="Basket skor">
+      <div class="page-hero-text">
+        <h1>Basketbollar</h1>
+        <p>Hitta rätt boll för dig</p>
+      </div>
+    </div>
+
+
+    <!--  PRODUKTER  -->
+    <section class="products" aria-labelledby="skor-title">
+      <h2 id="skor-title">Alla skor</h2>
+
+      <div class="product-grid">
+
+        
+
+        <!-- BOLL 1 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/bollar/molten.jpg"
+              data-hover="Bilder/bollar/molten2.jpg"
+              alt="Molten b7g5000-q5z"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Molten</span>
+            <h3>Molten b7g5000-q5z</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="1 av 5 stjärnor">★☆☆☆☆</div>
+            </div>
+            <a href="https://moltenusa.com/b7g5000-q5z/" class="btn">Hitta Produkten</a>
+          </div>
+        </article>
+
+        <!-- BOLL 2 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/bollar/wilson3x3.jpg"
+              data-hover="Bilder/bollar/wilson3x32.jpg"
+              alt="Wilson FIBA 3X3 GAME BASKETBALL"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Wilson</span>
+            <h3>Wilson FIBA 3X3 GAME BASKETBALL</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://www.basketshop.se/product/wilson-fiba-3x3-game-basketball-utomhusboll" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- BOLL 3 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/bollar/wilsonevonxt.jpg"
+              data-hover="Bilder/bollar/wilsonevonxt2.jpg"
+              alt="Wilson EVO NXT Indoor Gameball"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Wilson</span>
+            <h3>Wilson EVO NXT Indoor Gameball</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://nordicbasketball.se/wilson-evo-nxt-basketboll-stl-6?srsltid=AfmBOoqYJRhHHntfp8_ganZMX7WgwvXBu2O4nrjVR2a9tGwB1HMcHayIs8U" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- BOLL 4 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/bollar/wilsonnba.jpg"
+              data-hover="Bilder/bollar/wilsonnba2.jpg"
+              alt="Wilson Official NBA Basketboll"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Wilson</span>
+            <h3>Wilson Official NBA Basketboll</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://stockx.com/nike-kd-3-aunt-pearl" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- BOLL 5 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/bollar/wWilsonevonxt.jpg"
+              data-hover="Bilder/bollar/wWilsonevonxt2.jpg"
+              alt="WNBA Official Game Basketball"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Jordan</span>
+            <h3>WNBA Official Game Basketball</h3>
+            <div class="product-meta">
+              <p class="price">1 299 kr</p>
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://www.wilson.com/en-us/product/wilson-wnba-official-game-basketball-wz10058" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+
+        
+
+
+
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!--  FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 Basketshoppen</p>
+  </footer>
+
+
+   <script src="script.js"></script>
+ 
+
+</body>
+</html>

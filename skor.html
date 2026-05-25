@@ -1,0 +1,372 @@
+<!-- 
+**************************
+Namn: Giuliana Rivera
+Skola: Ehrensvärska Gymnasiet 
+Klass: TE3A
+e-mail: giulianabelen.riverarecinos.e@skola.karlskrona.se
+Version: 1.0
+Dokument namn: skor.html
+Senaste updateringen: 2026-05-25
+**************************
+-->
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skor – Basketshoppen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- MENY -->
+  <header class="header">
+    <div class="logo-container">
+      <a href="https://www.nba.com/"><img src="Bilder/NBAlogo3.png" alt="NBA" class="logo-img"></a>
+      <a href="https://www.wnba.com/"><img src="Bilder/WNBAlogo.png" alt="WNBA" class="logo-img"></a>
+      <span class="logo-text">Basketshoppen</span>
+    </div>
+
+    <nav class="nav" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li class="dropdown">
+          <button class="dropbtn">Produkter ▾</button>
+          <ul class="dropdown-menu">
+            <li><a href="skor.html">Skor</a></li>
+            <li><a href="bollar.html">Bollar</a></li>
+            <li><a href="kläder.html">Jerseys</a></li>
+          </ul>
+        </li>
+        <li><a href="omoss.html">Om oss</a></li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" aria-label="Öppna meny">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+
+  <main>
+
+    <!-- INLEDNING PÅ SIDAN -->
+    <!-- Byt src mot din banner-bild -->
+    <div class="page-hero">
+      <img src="Bilder/skor-banner.jpg" alt="Basket skor">
+      <div class="page-hero-text">
+        <h1>Skor</h1>
+        <p>Hitta rätt sko för din spelstil</p>
+      </div>
+    </div>
+
+
+    <!-- PRODUKTER -->
+    <section class="products" aria-labelledby="skor-title">
+      <h2 id="skor-title">Alla skor</h2>
+
+      <div class="product-grid">
+
+       
+
+        <!-- SKO 1 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/aonepink2.jpg"
+              data-hover="Bilder/skor/aonepink.jpg"
+              alt="A'one Pink aura"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>A'one Pink Aura</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://stockx.com/nike-aone-pink-aura-womens" class="btn">Hitta Produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 2 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/ja3pink.jpg"
+              data-hover="Bilder/skor/ja3pink2.jpg"
+              alt="Ja 3 “Max Volume” Hyper Pink/Mint Foam"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike Ja 3 “Max Volume” Hyper Pink/Mint Foam</h3>
+            <div class="product-meta">
+              <!-- <p class="price">1 899 kr</p> -->
+              <div class="stars" aria-label="3 av 5 stjärnor">★★★☆☆</div>
+            </div>
+            <a href="https://stockx.com/nike-ja-3-max-volume" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 3 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/jt3tropical.jpg"
+              data-hover="Bilder/skor/jt3tropical2.jpg"
+              alt="Jt 3 tropical"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Jordan</span>
+            <h3>Jt 3 tropical</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://stockx.com/air-jordan-tatum-3-highlights" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 4 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/kd3auntpearl.jpg"
+              data-hover="Bilder/skor/kd3auntpearl2.jpg"
+              alt="Kd 3 Aunt pearl"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Kd 3 Aunt pearl</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://stockx.com/nike-kd-3-aunt-pearl" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 5 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/kikiricejordan.jpg"
+              data-hover="Bilder/skor/kikiricejordan2.jpg"
+              alt="Air Jordan 38 Low "Kiki Rice" Cherry Blossom PE"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Jordan</span>
+            <h3>Air Jordan 38 Low "Kiki Rice" Cherry Blossom PE</h3>
+            <div class="product-meta">
+              <p class="price">1 299 kr</p>
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://www.si.com/fannation/sneakers/news/ucla-bruins-guard-kiki-rice-unveils-player-exclusive-jordan-brand-shoes" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 6 -->
+        <article class="product-card">
+          <div class="product-badge">Nyhet</div>
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/kobebrucelee.jpg"
+              data-hover="Bilder/skor/kobebrucelee2.jpg"
+              alt="Nike Kobe 5 Protro Bruce Lee"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike Kobe 5 Protro Bruce Lee</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://stockx.com/nike-kobe-5-protro-bruce-lee" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 7 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/kobeCC22Indiana.jpg"
+              data-hover="Bilder/skor/kobeCC22Indiana2.jpg"
+              alt="Nike Kobe 5 Protro Caitlin Clark Indiana Fever"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike Kobe 5 Protro Caitlin Clark Indiana Fever</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://stockx.com/nike-kobe-5-protro-caitlin-clark-indiana-fever" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 8 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/kobeMambacita.jpg"
+              data-hover="Bilder/skor/kobeMambacita2.jpg"
+              alt="Nike Kobe 6 Protro Mambacita Sweet 16"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike Kobe 6 Protro Mambacita Sweet 16</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://stockx.com/search?s=Nike+Kobe+6+Protro+Mambacita+Sweet+16" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 9 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/kobepink.jpg"
+              data-hover="Bilder/skor/kobepink2.jpg"
+              alt="Nike Kobe 6 Protro Kay Yow Think Pink (2021)"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike Kobe 6 Protro Kay Yow Think Pink (2021)</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://stockx.com/nike-kobe-protro-6-think-pink" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 10 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/lebronspacejamhigh.jpg"
+              data-hover="Bilder/skor/lebronspacejamhigh2.jpg"
+              alt="Nike LeBron 19 Tune Squad"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike LeBron 19 Tune Squad</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="2 av 5 stjärnor">★★☆☆☆</div>
+            </div>
+            <a href="https://stockx.com/nike-lebron-19-tune-squad" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 11 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/lebronspacejamlow.jpg"
+              data-hover="Bilder/skor/lebronspacejamlow2.jpg"
+              alt="Nike LeBron 18 Low Wile E. vs Roadrunner Space Jam"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike LeBron 18 Low Wile E. vs Roadrunner Space Jam</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://stockx.com/nike-lebron-18-low-wile-e-vs-roadrunner-space-jam" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 12 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/molaahkicks.jpg"
+              data-hover="Bilder/skor/molaahkicks2.jpg"
+              alt="TRIPLE DOUBLE STRAIGHT TO THE BAJA"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Moolah Kicks</span>
+            <h3>TRIPLE DOUBLE STRAIGHT TO THE BAJA</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="5 av 5 stjärnor">★★★★★</div>
+            </div>
+            <a href="https://moolahkicks.com/collections/triple-double/products/triple-double-pink-orange" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        <!-- SKO 13 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/pb5gtcut2.jpg"
+              data-hover="Bilder/skor/pb5gtcut.jpg"
+              alt="Nike GT Hustle 3 Paige Bueckers PE"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike GT Hustle 3 Paige Bueckers PE</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://stockx.com/nike-gt-hustle-3-paige-bueckers-pe" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+
+        
+        <!-- SKO 13 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img
+              src="Bilder/skor/sabrina3liberty.jpg"
+              data-hover="Bilder/skor/sabrina3liberty2.jpg"
+              alt="Nike Sabrina 3 LX All-Star Warning Label"
+              class="hover-img"
+            >
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Nike</span>
+            <h3>Nike Sabrina 3 LX All-Star Warning Label (Women's)</h3>
+            <div class="product-meta">
+              <div class="stars" aria-label="4 av 5 stjärnor">★★★★☆</div>
+            </div>
+            <a href="https://stockx.com/nike-sabrina-3-all-star-warning-label-womens" class="btn">Hitta produkten</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2026 Basketshoppen</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
